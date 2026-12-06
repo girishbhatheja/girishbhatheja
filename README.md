@@ -2,7 +2,7 @@
 
 **Infrastructure engineer → Cloud & DevOps** · M.Sc. student (1st semester), CCCE at THM (Technische Hochschule Mittelhessen) · based in Hesse · open to **Werkstudent** roles in the Frankfurt area
 
-- 🖥️ **5 years** running, troubleshooting and upgrading **VMware vSphere / ESXi** production environments in India
+- 🖥️ **5+ years in IT operations** in India: Linux and AWS incident support for the **Singapore Exchange** (HCL Technologies), then administering, troubleshooting and upgrading **VMware ESXi / vCenter** for managed-service clients
 - ⚙️ Now automating that world with **Terraform, Ansible, Kubernetes, Jenkins and Prometheus**
 - 📡 Built IoT telemetry pipelines with **MQTT, InfluxDB and Grafana**
 
